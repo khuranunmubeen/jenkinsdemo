@@ -1,0 +1,7 @@
+
+this is the first line of the code
+
+This is the second line of the code
+
+pushing this file in to the git
+
